@@ -17,10 +17,10 @@ This downloads caniuse `data-2.0.json` and renders `index.html`. It needs Python
 ## Architecture
 
 - **`build/build.py`**: the `FEATURES` list of `Feature` records and the build. Fixed columns read each browser's `current_version` in caniuse, not the newest listed version, which may be unreleased. Partial support carries the caniuse footnotes as a tooltip. The build fails on an unknown caniuse id.
-- **`build/template.html.j2`**: renders the table with Pico CSS. Feature names are row headers with their description as visible text. A small inline head script applies the saved theme before first paint.
+- **`build/template.html.j2`**: renders the table with femto. Feature names are row headers with their description as visible text. A small inline head script applies the saved theme before first paint.
 - **`index.html`**: generated and untracked. Never edit it; re-run the build.
 - **`app.js`**: ES module. Evaluates each `data-detect` expression to fill the "Your Browser" column, runs the auto/light/dark theme toggle, and registers the service worker.
-- **`sw.js`**: network-first for same-origin requests, cache-first for the pinned Pico stylesheet. Bump `CACHE_NAME` when `PRECACHE` changes.
+- **`sw.js`**: network-first for same-origin requests, cache-first for the pinned femto stylesheet. Bump `CACHE_NAME` when `PRECACHE` changes.
 - **`manifest.json`**, **`icons/`**, **`screenshots/`**: install metadata. Regenerate the screenshots when the layout changes noticeably.
 - **`.github/workflows/update-data.yml`**: rebuilds and deploys to GitHub Pages on push and weekly. A keepalive job re-enables the workflow so GitHub does not disable the schedule. Only the files copied into `_site/` are published.
 
@@ -37,7 +37,7 @@ Without a caniuse id, set both `android` and `ios`. Setting either on a caniuse 
 
 ## Key Details
 
-- CSS: Pico CSS 2.1.1 from jsDelivr, pinned with SRI. Prefer Pico classes, elements and variables over custom CSS.
+- CSS: femto 3.0.0-alpha.1 from jsDelivr, pinned with SRI. Prefer femto classes, elements and variables over custom CSS.
 - Icons: Unicode ✔ ✘ ⚠ ?, with U+FE0E after ✔, ⚠ and ☀ so they render as recolorable text, not emoji.
 - Support values: `y` (supported), `a` (partial), `n` (no). Flagged, polyfill-only and unknown caniuse values count as `n`.
 - Detect expressions run in the page and return true or false. One that fails to compile shows unknown and logs an error.

@@ -33,7 +33,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary">
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.min.css" integrity="sha384-L1dWfspMTHU/ApYnFiMz2QID/PlP1xCW9visvBdbEkOLkSSWsP6ZJWhPw6apiXxU" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@leoherzog/femto@3.0.0-alpha.1/dist/femto.min.css" integrity="sha384-q4M4Exo2MTNJ35cHvwDcVzHMbKhB6nPOVEpoT6JnVChvKwIQf1CG4ZA7RCSlLop8" crossorigin="anonymous">
   <script>
     // Applies a saved theme before first paint; app.js runs the toggle.
     try {
@@ -44,16 +44,16 @@
   <style>
     /* Header words set the icon columns' minimum width, so phones need smaller headers to fit 360px. */
     @media (max-width: 575.98px) {
-      :root { --pico-spacing: 0.5rem; }
+      :root { --femto-spacing: 0.5rem; }
       thead { font-size: 0.8125rem; }
     }
 
-    .support-y { color: var(--pico-ins-color); }
+    .support-y { color: var(--femto-ins-color); }
     .support-a { color: light-dark(#977000, #ffbf00); }
-    .support-n { color: var(--pico-del-color); }
-    .support-u { color: var(--pico-muted-color); }
+    .support-n { color: var(--femto-del-color); }
+    .support-u { color: var(--femto-muted-color); }
 
-    tr.gripe > * { background-color: color-mix(in srgb, var(--pico-del-color) 10%, var(--pico-background-color)); }
+    tr.gripe > * { background-color: color-mix(in srgb, var(--femto-del-color) 10%, var(--femto-card-background-color)); }
 
     td,
     thead th:not(:first-child) {
@@ -70,7 +70,7 @@
       overflow-wrap: anywhere;
     }
 
-    /* Pico sizes tooltips to half their host; let them grow to a readable width instead. */
+    /* femto sizes tooltips to half their host; let them grow to a readable width instead. */
     [data-tooltip]::before {
       width: max-content;
       max-width: min(40ch, 50vw);
@@ -88,9 +88,9 @@
     }
 
     #theme-toggle {
-      --pico-background-color: transparent;
-      --pico-border-color: transparent;
-      --pico-color: var(--pico-muted-color);
+      --femto-background-color: transparent;
+      --femto-border-color: transparent;
+      --femto-color: var(--femto-muted-color);
       font-size: 1.25rem;
     }
   </style>
