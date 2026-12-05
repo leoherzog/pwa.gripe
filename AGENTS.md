@@ -37,7 +37,7 @@ Without a caniuse id, set both `android` and `ios`. Setting either on a caniuse 
 
 ## Key Details
 
-- CSS: femto 3.0.0-beta.1 from jsDelivr, pinned with SRI. Prefer femto classes, elements and variables over custom CSS.
+- CSS: femto 3.0.0-beta.2 from jsDelivr, pinned with SRI. Prefer femto classes, elements and variables over custom CSS.
 - Icons: Unicode ✔ ✘ ⚠ ?, with U+FE0E after ✔, ⚠ and ☀ so they render as recolorable text, not emoji.
 - Support values: `y` (supported), `a` (partial), `n` (no). Flagged, polyfill-only and unknown caniuse values count as `n`.
 - Detect expressions run in the page and return true or false. One that fails to compile shows unknown and logs an error.

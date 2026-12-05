@@ -1,12 +1,12 @@
 // Offline support: network-first for same-origin requests, cache-first for the pinned femto stylesheet.
 // Bump CACHE_NAME whenever PRECACHE changes so old entries are evicted.
 
-const CACHE_NAME = "pwa-gripe-v4";
+const CACHE_NAME = "pwa-gripe-v5";
 const PRECACHE = [
   "/",
   "/app.js",
   "/manifest.json",
-  "https://cdn.jsdelivr.net/npm/@leoherzog/femto@3.0.0-beta.1/dist/femto.min.css",
+  "https://cdn.jsdelivr.net/npm/@leoherzog/femto@3.0.0-beta.2/dist/femto.min.css",
 ];
 
 self.addEventListener("install", (e) => {
